@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0283-move-zeroes) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0076-minimum-window-substring) |
 | [0146-lru-cache](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0424-longest-repeating-character-replacement) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0846-hand-of-straights](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0846-hand-of-straights) |
@@ -225,12 +227,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0229-majority-element-ii) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0992-subarrays-with-k-different-integers) |
 ## Sorting
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0229-majority-element-ii) |
 | [0435-non-overlapping-intervals](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0455-assign-cookies) |
 | [0846-hand-of-straights](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0846-hand-of-straights) |
@@ -359,4 +363,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
