@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0057-insert-interval) |
+| [0075-sort-colors](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0085-maximal-rectangle) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0455-assign-cookies) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0229-majority-element-ii) |
 | [0435-non-overlapping-intervals](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0435-non-overlapping-intervals) |
@@ -364,4 +367,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Rituraj-30/DSA-Problem-solve/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
